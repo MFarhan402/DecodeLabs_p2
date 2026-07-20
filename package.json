@@ -6,6 +6,6 @@
   "scripts": {
     "start": "node index.js"
   },
-  "author": "Intern",
+  "author": "Muhammad Farhan (Intern)",
   "license": "MIT"
 }

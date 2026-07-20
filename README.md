@@ -15,4 +15,4 @@ npm start
 ```
 
 ## License
-MIT License. Copyright (c) 2026 DecodeLabs Intern.
+MIT License. Copyright (c) 2026 Muhammad Farhan.
